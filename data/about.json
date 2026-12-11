@@ -1,0 +1,34 @@
+{
+ "region": "전남 나주시 진포동",
+ "nameEn": "Naju University",
+ "added": "2026-12-11",
+ "rank": 398,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "DONGSHIN",
+   "campus": "동신대학교",
+   "km": 7.7
+  },
+  {
+   "code": "KENTECH",
+   "campus": "한국에너지공과대학교",
+   "km": 14.1
+  },
+  {
+   "code": "CHODANG",
+   "campus": "초당대학교",
+   "km": 16.3
+  },
+  {
+   "code": "HONAM",
+   "campus": "호남대학교",
+   "km": 19.1
+  },
+  {
+   "code": "GJCU",
+   "campus": "광주가톨릭대학교",
+   "km": 19.7
+  }
+ ]
+}
